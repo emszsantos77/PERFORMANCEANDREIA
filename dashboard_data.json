@@ -1,0 +1,1873 @@
+{
+    "monthly_metrics": [
+        {
+            "mes": "2026-01",
+            "faturamento_liq": 1950209.45,
+            "peso_liq": 184944.87,
+            "positivacao": 629,
+            "pct_troca": 1.19,
+            "ticket_medio": 585.12,
+            "fat_growth_mom": 0.0,
+            "peso_growth_mom": 0.0
+        },
+        {
+            "mes": "2026-02",
+            "faturamento_liq": 1797548.24,
+            "peso_liq": 98640.52,
+            "positivacao": 603,
+            "pct_troca": 1.0,
+            "ticket_medio": 660.86,
+            "fat_growth_mom": -7.83,
+            "peso_growth_mom": -46.66
+        },
+        {
+            "mes": "2026-03",
+            "faturamento_liq": 1939866.31,
+            "peso_liq": 113881.71,
+            "positivacao": 608,
+            "pct_troca": 1.16,
+            "ticket_medio": 583.42,
+            "fat_growth_mom": 7.92,
+            "peso_growth_mom": 15.45
+        },
+        {
+            "mes": "2026-04",
+            "faturamento_liq": 1940873.58,
+            "peso_liq": 103217.5,
+            "positivacao": 627,
+            "pct_troca": 1.16,
+            "ticket_medio": 533.94,
+            "fat_growth_mom": 0.05,
+            "peso_growth_mom": -9.36
+        },
+        {
+            "mes": "2026-05",
+            "faturamento_liq": 1882591.37,
+            "peso_liq": 126558.48,
+            "positivacao": 620,
+            "pct_troca": 1.31,
+            "ticket_medio": 624.82,
+            "fat_growth_mom": -3.0,
+            "peso_growth_mom": 22.61
+        },
+        {
+            "mes": "2026-06",
+            "faturamento_liq": 2068888.49,
+            "peso_liq": 129557.84,
+            "positivacao": 640,
+            "pct_troca": 1.29,
+            "ticket_medio": 629.42,
+            "fat_growth_mom": 9.9,
+            "peso_growth_mom": 2.37
+        }
+    ],
+    "averages": {
+        "faturamento_liq": 1929996.24,
+        "peso_liq": 126133.49,
+        "positivacao": 621.2,
+        "pct_troca": 1.18,
+        "ticket_medio": 602.93,
+        "growth_fat": 1.41,
+        "growth_peso": -3.12,
+        "growth_pos": 0.39,
+        "growth_troca": 2.29,
+        "growth_tm": 2.1
+    },
+    "sellers_ranking": [
+        {
+            "vendedor_id": 11,
+            "nome": "Bruno Oliveira",
+            "jun_net": 263247.19,
+            "may_net": 243001.66,
+            "growth_mom": 8.33,
+            "foto_url": "Imagens_vendedores/11",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 261725.44,
+                    "peso_liq": 26942.0,
+                    "positivacao": 111
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 224884.37,
+                    "peso_liq": 13997.57,
+                    "positivacao": 103
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 418222.0,
+                    "peso_liq": 22308.65,
+                    "positivacao": 137
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 319116.08,
+                    "peso_liq": 16306.53,
+                    "positivacao": 121
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 243001.66,
+                    "peso_liq": 12284.45,
+                    "positivacao": 119
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 263247.19,
+                    "peso_liq": 16605.03,
+                    "positivacao": 116
+                }
+            ]
+        },
+        {
+            "vendedor_id": 107,
+            "nome": "Evanilson Novais (107)",
+            "jun_net": 234580.27,
+            "may_net": 198856.51,
+            "growth_mom": 17.96,
+            "foto_url": "Imagens_vendedores/107",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 229990.89,
+                    "peso_liq": 11210.08,
+                    "positivacao": 118
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 180629.26,
+                    "peso_liq": 8381.18,
+                    "positivacao": 104
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 210619.37,
+                    "peso_liq": 9869.58,
+                    "positivacao": 105
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 215387.75,
+                    "peso_liq": 12502.43,
+                    "positivacao": 118
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 198856.51,
+                    "peso_liq": 14760.59,
+                    "positivacao": 108
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 234580.27,
+                    "peso_liq": 11480.86,
+                    "positivacao": 112
+                }
+            ]
+        },
+        {
+            "vendedor_id": 6,
+            "nome": "Everaldo Alves",
+            "jun_net": 225319.7,
+            "may_net": 223316.63,
+            "growth_mom": 0.9,
+            "foto_url": "Imagens_vendedores/6",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 240137.41,
+                    "peso_liq": 14527.09,
+                    "positivacao": 121
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 199037.82,
+                    "peso_liq": 11136.03,
+                    "positivacao": 97
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 219495.85,
+                    "peso_liq": 11969.12,
+                    "positivacao": 104
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 225818.74,
+                    "peso_liq": 12855.8,
+                    "positivacao": 124
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 223316.63,
+                    "peso_liq": 12456.21,
+                    "positivacao": 109
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 225319.7,
+                    "peso_liq": 12004.26,
+                    "positivacao": 108
+                }
+            ]
+        },
+        {
+            "vendedor_id": 4,
+            "nome": "Gabriel Pereira",
+            "jun_net": 219236.87,
+            "may_net": 208681.0,
+            "growth_mom": 5.06,
+            "foto_url": "Imagens_vendedores/4",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 219418.35,
+                    "peso_liq": 12073.01,
+                    "positivacao": 92
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 218781.04,
+                    "peso_liq": 11371.85,
+                    "positivacao": 97
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 202902.33,
+                    "peso_liq": 10615.99,
+                    "positivacao": 91
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 213366.46,
+                    "peso_liq": 11335.68,
+                    "positivacao": 89
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 208681.0,
+                    "peso_liq": 10627.51,
+                    "positivacao": 94
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 219236.87,
+                    "peso_liq": 10467.06,
+                    "positivacao": 98
+                }
+            ]
+        },
+        {
+            "vendedor_id": 88,
+            "nome": "Joelson Miranda",
+            "jun_net": 211294.27,
+            "may_net": 204434.66,
+            "growth_mom": 3.36,
+            "foto_url": "Imagens_vendedores/88",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 188875.69,
+                    "peso_liq": 15030.01,
+                    "positivacao": 99
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 172792.68,
+                    "peso_liq": 13157.92,
+                    "positivacao": 88
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 197779.77,
+                    "peso_liq": 10476.17,
+                    "positivacao": 93
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 211539.27,
+                    "peso_liq": 10344.1,
+                    "positivacao": 97
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 204434.66,
+                    "peso_liq": 17279.41,
+                    "positivacao": 101
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 211294.27,
+                    "peso_liq": 20431.69,
+                    "positivacao": 100
+                }
+            ]
+        },
+        {
+            "vendedor_id": 84,
+            "nome": "Maria Elizabete",
+            "jun_net": 204814.6,
+            "may_net": 182490.38,
+            "growth_mom": 12.23,
+            "foto_url": "Imagens_vendedores/84",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 157894.62,
+                    "peso_liq": 39367.68,
+                    "positivacao": 101
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 154555.22,
+                    "peso_liq": 8017.83,
+                    "positivacao": 102
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 163336.04,
+                    "peso_liq": 17309.76,
+                    "positivacao": 110
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 179561.76,
+                    "peso_liq": 9925.56,
+                    "positivacao": 112
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 182490.38,
+                    "peso_liq": 18299.63,
+                    "positivacao": 106
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 204814.6,
+                    "peso_liq": 20349.48,
+                    "positivacao": 107
+                }
+            ]
+        },
+        {
+            "vendedor_id": 46,
+            "nome": "André Rodrigues",
+            "jun_net": 203755.38,
+            "may_net": 187255.74,
+            "growth_mom": 8.81,
+            "foto_url": "Imagens_vendedores/46",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 191729.85,
+                    "peso_liq": 14689.83,
+                    "positivacao": 99
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 182049.89,
+                    "peso_liq": 10480.45,
+                    "positivacao": 102
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 167487.19,
+                    "peso_liq": 9173.53,
+                    "positivacao": 107
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 193389.68,
+                    "peso_liq": 10609.34,
+                    "positivacao": 102
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 187255.74,
+                    "peso_liq": 10291.37,
+                    "positivacao": 105
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 203755.38,
+                    "peso_liq": 11022.87,
+                    "positivacao": 104
+                }
+            ]
+        },
+        {
+            "vendedor_id": 43,
+            "nome": "Romilson Alves",
+            "jun_net": 185471.58,
+            "may_net": 165788.75,
+            "growth_mom": 11.87,
+            "foto_url": "Imagens_vendedores/43",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 161074.64,
+                    "peso_liq": 10245.98,
+                    "positivacao": 49
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 162753.0,
+                    "peso_liq": 8643.75,
+                    "positivacao": 58
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 210287.09,
+                    "peso_liq": 11096.1,
+                    "positivacao": 55
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 154645.16,
+                    "peso_liq": 9297.02,
+                    "positivacao": 53
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 165788.75,
+                    "peso_liq": 8275.83,
+                    "positivacao": 47
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 185471.58,
+                    "peso_liq": 9765.42,
+                    "positivacao": 62
+                }
+            ]
+        },
+        {
+            "vendedor_id": 172,
+            "nome": "Agnaldo Silva (75 99889-0341)",
+            "jun_net": 162648.74,
+            "may_net": 134014.63,
+            "growth_mom": 21.37,
+            "foto_url": "Imagens_vendedores/172",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 0.0,
+                    "peso_liq": 0.0,
+                    "positivacao": 0
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 0.0,
+                    "peso_liq": 0.0,
+                    "positivacao": 0
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 0.0,
+                    "peso_liq": 0.0,
+                    "positivacao": 0
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 90736.9,
+                    "peso_liq": 5039.67,
+                    "positivacao": 55
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 134014.63,
+                    "peso_liq": 8657.64,
+                    "positivacao": 84
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 162648.74,
+                    "peso_liq": 7782.74,
+                    "positivacao": 86
+                }
+            ]
+        },
+        {
+            "vendedor_id": 90,
+            "nome": "Larissa Mendes",
+            "jun_net": 158519.89,
+            "may_net": 134751.41,
+            "growth_mom": 17.64,
+            "foto_url": "Imagens_vendedores/90",
+            "historico": [
+                {
+                    "mes": "2026-01",
+                    "fat_liq": 124369.24,
+                    "peso_liq": 31105.01,
+                    "positivacao": 43
+                },
+                {
+                    "mes": "2026-02",
+                    "fat_liq": 145957.18,
+                    "peso_liq": 5560.89,
+                    "positivacao": 42
+                },
+                {
+                    "mes": "2026-03",
+                    "fat_liq": 150313.99,
+                    "peso_liq": 11099.82,
+                    "positivacao": 36
+                },
+                {
+                    "mes": "2026-04",
+                    "fat_liq": 137311.78,
+                    "peso_liq": 5001.37,
+                    "positivacao": 49
+                },
+                {
+                    "mes": "2026-05",
+                    "fat_liq": 134751.41,
+                    "peso_liq": 13625.84,
+                    "positivacao": 44
+                },
+                {
+                    "mes": "2026-06",
+                    "fat_liq": 158519.89,
+                    "peso_liq": 9648.44,
+                    "positivacao": 52
+                }
+            ]
+        }
+    ],
+    "industries_growth": [
+        {
+            "fornecedor": "Amendupã",
+            "avg_fat_g": 35.45,
+            "avg_peso_g": 55.93,
+            "avg_pos_g": 300.0,
+            "combined_growth": 130.46,
+            "jun_net": 11303.43,
+            "avg_positivacao": 3.2,
+            "avg_faturamento": 10316.43,
+            "avg_peso": 509.48,
+            "mom_fat": -8.2,
+            "mom_peso": -9.45,
+            "mom_pos": 0.0
+        },
+        {
+            "fornecedor": "McCain",
+            "avg_fat_g": 26.08,
+            "avg_peso_g": 27.79,
+            "avg_pos_g": 39.6,
+            "combined_growth": 31.15,
+            "jun_net": 39606.61,
+            "avg_positivacao": 20.8,
+            "avg_faturamento": 28037.95,
+            "avg_peso": 1367.32,
+            "mom_fat": 44.43,
+            "mom_peso": 38.42,
+            "mom_pos": 28.57
+        },
+        {
+            "fornecedor": "Catupiry",
+            "avg_fat_g": 1.17,
+            "avg_peso_g": 77.88,
+            "avg_pos_g": 2.81,
+            "combined_growth": 27.29,
+            "jun_net": 116194.71,
+            "avg_positivacao": 66.0,
+            "avg_faturamento": 107722.48,
+            "avg_peso": 21690.35,
+            "mom_fat": 12.8,
+            "mom_peso": 172.54,
+            "mom_pos": 7.25
+        },
+        {
+            "fornecedor": "Sulminas",
+            "avg_fat_g": 9.74,
+            "avg_peso_g": 9.66,
+            "avg_pos_g": 45.12,
+            "combined_growth": 21.5,
+            "jun_net": 23809.41,
+            "avg_positivacao": 9.2,
+            "avg_faturamento": 17747.53,
+            "avg_peso": 1419.83,
+            "mom_fat": 41.5,
+            "mom_peso": 53.83,
+            "mom_pos": 171.43
+        },
+        {
+            "fornecedor": "POLENGHI INDS.",
+            "avg_fat_g": 4.01,
+            "avg_peso_g": 6.6,
+            "avg_pos_g": 41.0,
+            "combined_growth": 17.2,
+            "jun_net": 10763.28,
+            "avg_positivacao": 3.7,
+            "avg_faturamento": 10050.33,
+            "avg_peso": 66.05,
+            "mom_fat": 0.78,
+            "mom_peso": 12.68,
+            "mom_pos": 25.0
+        },
+        {
+            "fornecedor": "Ok Alimentos",
+            "avg_fat_g": -6.95,
+            "avg_peso_g": -7.82,
+            "avg_pos_g": 56.67,
+            "combined_growth": 13.97,
+            "jun_net": 7111.37,
+            "avg_positivacao": 2.8,
+            "avg_faturamento": 8962.93,
+            "avg_peso": 108.29,
+            "mom_fat": -17.85,
+            "mom_peso": 4.15,
+            "mom_pos": -66.67
+        },
+        {
+            "fornecedor": "FRICÓ",
+            "avg_fat_g": -15.56,
+            "avg_peso_g": -14.99,
+            "avg_pos_g": 57.67,
+            "combined_growth": 9.04,
+            "jun_net": 5540.57,
+            "avg_positivacao": 4.3,
+            "avg_faturamento": 8986.73,
+            "avg_peso": 491.33,
+            "mom_fat": -7.25,
+            "mom_peso": -10.89,
+            "mom_pos": 200.0
+        },
+        {
+            "fornecedor": "NOVA MIX QUATA",
+            "avg_fat_g": 3.01,
+            "avg_peso_g": -81.05,
+            "avg_pos_g": 100.0,
+            "combined_growth": 7.32,
+            "jun_net": 5518.64,
+            "avg_positivacao": 3.0,
+            "avg_faturamento": 5438.02,
+            "avg_peso": 14268.08,
+            "mom_fat": 3.01,
+            "mom_peso": -81.05,
+            "mom_pos": 100.0
+        },
+        {
+            "fornecedor": "Mezzani",
+            "avg_fat_g": -2.24,
+            "avg_peso_g": -1.74,
+            "avg_pos_g": 19.39,
+            "combined_growth": 5.14,
+            "jun_net": 26897.89,
+            "avg_positivacao": 11.2,
+            "avg_faturamento": 25901.52,
+            "avg_peso": 753.48,
+            "mom_fat": 11.96,
+            "mom_peso": 12.34,
+            "mom_pos": 150.0
+        },
+        {
+            "fornecedor": "Divinus",
+            "avg_fat_g": 5.33,
+            "avg_peso_g": 3.53,
+            "avg_pos_g": 5.21,
+            "combined_growth": 4.69,
+            "jun_net": 161009.51,
+            "avg_positivacao": 92.8,
+            "avg_faturamento": 138448.18,
+            "avg_peso": 11804.13,
+            "mom_fat": 12.29,
+            "mom_peso": 12.64,
+            "mom_pos": 6.0
+        },
+        {
+            "fornecedor": "Guarathon",
+            "avg_fat_g": -2.56,
+            "avg_peso_g": -2.72,
+            "avg_pos_g": 16.67,
+            "combined_growth": 3.8,
+            "jun_net": 14383.86,
+            "avg_positivacao": 1.5,
+            "avg_faturamento": 14612.3,
+            "avg_peso": 3505.82,
+            "mom_fat": -3.89,
+            "mom_peso": -8.06,
+            "mom_pos": -100.0
+        },
+        {
+            "fornecedor": "Bimbo",
+            "avg_fat_g": 2.17,
+            "avg_peso_g": 3.1,
+            "avg_pos_g": 1.06,
+            "combined_growth": 2.11,
+            "jun_net": 555227.34,
+            "avg_positivacao": 292.2,
+            "avg_faturamento": 510672.02,
+            "avg_peso": 17261.9,
+            "mom_fat": 19.06,
+            "mom_peso": 26.33,
+            "mom_pos": 10.66
+        },
+        {
+            "fornecedor": "Fini",
+            "avg_fat_g": 3.8,
+            "avg_peso_g": 1.11,
+            "avg_pos_g": 0.45,
+            "combined_growth": 1.79,
+            "jun_net": 146716.52,
+            "avg_positivacao": 83.2,
+            "avg_faturamento": 124437.68,
+            "avg_peso": 2058.78,
+            "mom_fat": 2.01,
+            "mom_peso": 2.84,
+            "mom_pos": 17.5
+        },
+        {
+            "fornecedor": "AQUACOCO",
+            "avg_fat_g": 0.24,
+            "avg_peso_g": -0.44,
+            "avg_pos_g": 1.45,
+            "combined_growth": 0.42,
+            "jun_net": 74868.79,
+            "avg_positivacao": 32.7,
+            "avg_faturamento": 66857.63,
+            "avg_peso": 8979.6,
+            "mom_fat": 20.98,
+            "mom_peso": 23.59,
+            "mom_pos": 15.62
+        },
+        {
+            "fornecedor": "Lactalis",
+            "avg_fat_g": 0.78,
+            "avg_peso_g": -5.2,
+            "avg_pos_g": 1.32,
+            "combined_growth": -1.03,
+            "jun_net": 806783.08,
+            "avg_positivacao": 368.3,
+            "avg_faturamento": 780624.49,
+            "avg_peso": 43980.86,
+            "mom_fat": 7.81,
+            "mom_peso": 11.23,
+            "mom_pos": 3.81
+        },
+        {
+            "fornecedor": "Cemil",
+            "avg_fat_g": -1.53,
+            "avg_peso_g": -2.22,
+            "avg_pos_g": -2.41,
+            "combined_growth": -2.05,
+            "jun_net": 31765.45,
+            "avg_positivacao": 13.3,
+            "avg_faturamento": 32024.42,
+            "avg_peso": 3393.42,
+            "mom_fat": -2.58,
+            "mom_peso": 3.88,
+            "mom_pos": -14.29
+        },
+        {
+            "fornecedor": "FRINORDESTE ALIMENTOS",
+            "avg_fat_g": -1.89,
+            "avg_peso_g": -12.9,
+            "avg_pos_g": -14.29,
+            "combined_growth": -9.69,
+            "jun_net": 6438.33,
+            "avg_positivacao": 6.5,
+            "avg_faturamento": 6500.51,
+            "avg_peso": 14.5,
+            "mom_fat": -1.89,
+            "mom_peso": -12.9,
+            "mom_pos": -14.29
+        },
+        {
+            "fornecedor": "Flor do Vale",
+            "avg_fat_g": -25.33,
+            "avg_peso_g": -28.06,
+            "avg_pos_g": -15.17,
+            "combined_growth": -22.85,
+            "jun_net": 188.0,
+            "avg_positivacao": 5.3,
+            "avg_faturamento": 12277.47,
+            "avg_peso": 845.11,
+            "mom_fat": -98.47,
+            "mom_peso": -97.93,
+            "mom_pos": -100.0
+        },
+        {
+            "fornecedor": "BEBIDAS MUTERLE",
+            "avg_fat_g": -39.1,
+            "avg_peso_g": -39.99,
+            "avg_pos_g": -22.5,
+            "combined_growth": -33.86,
+            "jun_net": 4644.29,
+            "avg_positivacao": 4.0,
+            "avg_faturamento": 9569.26,
+            "avg_peso": 3398.0,
+            "mom_fat": -55.84,
+            "mom_peso": -57.21,
+            "mom_pos": -25.0
+        }
+    ],
+    "top_cities_growth": [
+        {
+            "cidade": "Palmeiras",
+            "avg_fat_g": 11.01,
+            "avg_peso_g": 49.35,
+            "avg_pos_g": 2.75,
+            "combined_growth": 21.04,
+            "jun_net": 152798.58
+        },
+        {
+            "cidade": "Abaira",
+            "avg_fat_g": 17.87,
+            "avg_peso_g": 15.77,
+            "avg_pos_g": 3.0,
+            "combined_growth": 12.21,
+            "jun_net": 24359.2
+        },
+        {
+            "cidade": "Ibicoara",
+            "avg_fat_g": 2.48,
+            "avg_peso_g": 24.2,
+            "avg_pos_g": 0.79,
+            "combined_growth": 9.16,
+            "jun_net": 115370.37
+        },
+        {
+            "cidade": "Bonito",
+            "avg_fat_g": 2.42,
+            "avg_peso_g": 19.25,
+            "avg_pos_g": 3.5,
+            "combined_growth": 8.39,
+            "jun_net": 67267.92
+        },
+        {
+            "cidade": "Barra Da Estiva",
+            "avg_fat_g": 4.84,
+            "avg_peso_g": 11.02,
+            "avg_pos_g": 1.51,
+            "combined_growth": 5.79,
+            "jun_net": 118916.09
+        }
+    ],
+    "worst_cities_growth": [
+        {
+            "cidade": "Lencois",
+            "avg_fat_g": -1.75,
+            "avg_peso_g": -11.98,
+            "avg_pos_g": -1.12,
+            "combined_growth": -4.95,
+            "jun_net": 113012.28
+        },
+        {
+            "cidade": "Mulungu Do Morro",
+            "avg_fat_g": -7.26,
+            "avg_peso_g": -3.85,
+            "avg_pos_g": -0.68,
+            "combined_growth": -3.93,
+            "jun_net": 15234.92
+        },
+        {
+            "cidade": "Andarai",
+            "avg_fat_g": -2.06,
+            "avg_peso_g": -7.88,
+            "avg_pos_g": -1.41,
+            "combined_growth": -3.78,
+            "jun_net": 59328.2
+        },
+        {
+            "cidade": "Oliveira Brejinhos",
+            "avg_fat_g": -3.8,
+            "avg_peso_g": 0.9,
+            "avg_pos_g": -3.2,
+            "combined_growth": -2.03,
+            "jun_net": 54930.81
+        },
+        {
+            "cidade": "Souto Soares",
+            "avg_fat_g": -2.61,
+            "avg_peso_g": -0.85,
+            "avg_pos_g": 0.9,
+            "combined_growth": -0.85,
+            "jun_net": 26967.97
+        }
+    ],
+    "all_cities": [
+        "Abaira",
+        "Andarai",
+        "Barra Da Estiva",
+        "Barra Do Mendes",
+        "Barro Alto",
+        "Boninal",
+        "Bonito",
+        "Brotas De Macaubas",
+        "Cafarnaum",
+        "Canarana",
+        "Ibicoara",
+        "Ibiquera",
+        "Ibitiara",
+        "Ipupiara",
+        "Iramaia",
+        "Iraquara",
+        "Itaete",
+        "Lencois",
+        "Mucuge",
+        "Mulungu Do Morro",
+        "Nova Redencao",
+        "Novo Horizonte",
+        "Oliveira Brejinhos",
+        "Palmeiras",
+        "Piata",
+        "Seabra",
+        "Souto Soares",
+        "Utinga",
+        "Wagner"
+    ],
+    "all_fornecedores": [
+        "AQUACOCO",
+        "Amendupã",
+        "BEBIDAS MUTERLE",
+        "Bimbo",
+        "COCO DO VALE",
+        "Catupiry",
+        "Cemil",
+        "Divinus",
+        "Doces Vieira",
+        "FRICÓ",
+        "FRIGOLD",
+        "FRINORDESTE ALIMENTOS",
+        "Fini",
+        "Flor do Vale",
+        "GULOZITOS ALIM",
+        "Guarathon",
+        "Jayna",
+        "Kejão",
+        "Lactalis",
+        "McCain",
+        "Mezzani",
+        "NOVA MIX QUATA",
+        "OURO VERDE",
+        "Ok Alimentos",
+        "POLENGHI INDS.",
+        "SANTA HELENA",
+        "Sulminas",
+        "VINICOLA CASA MUTERLE",
+        "Vale do Pardo"
+    ],
+    "all_vendedores": [
+        {
+            "id": 11,
+            "nome": "Bruno Oliveira"
+        },
+        {
+            "id": 107,
+            "nome": "Evanilson Novais (107)"
+        },
+        {
+            "id": 6,
+            "nome": "Everaldo Alves"
+        },
+        {
+            "id": 4,
+            "nome": "Gabriel Pereira"
+        },
+        {
+            "id": 88,
+            "nome": "Joelson Miranda"
+        },
+        {
+            "id": 84,
+            "nome": "Maria Elizabete"
+        },
+        {
+            "id": 46,
+            "nome": "André Rodrigues"
+        },
+        {
+            "id": 43,
+            "nome": "Romilson Alves"
+        },
+        {
+            "id": 172,
+            "nome": "Agnaldo Silva (75 99889-0341)"
+        },
+        {
+            "id": 90,
+            "nome": "Larissa Mendes"
+        }
+    ],
+    "screen2_industries": [
+        {
+            "fornecedor": "Lactalis",
+            "faturamento": 780624.49,
+            "peso": 43980.86,
+            "positivacao": 646.8,
+            "mom_fat": 7.81,
+            "mom_peso": 11.23,
+            "mom_pos": 1.07
+        },
+        {
+            "fornecedor": "Bimbo",
+            "faturamento": 510672.02,
+            "peso": 17261.9,
+            "positivacao": 557.5,
+            "mom_fat": 19.06,
+            "mom_peso": 26.33,
+            "mom_pos": 0.37
+        },
+        {
+            "fornecedor": "Divinus",
+            "faturamento": 138448.18,
+            "peso": 11804.13,
+            "positivacao": 363.0,
+            "mom_fat": 12.29,
+            "mom_peso": 12.64,
+            "mom_pos": 2.47
+        },
+        {
+            "fornecedor": "Fini",
+            "faturamento": 124437.68,
+            "peso": 2058.78,
+            "positivacao": 302.2,
+            "mom_fat": 2.01,
+            "mom_peso": 2.84,
+            "mom_pos": -20.11
+        },
+        {
+            "fornecedor": "Catupiry",
+            "faturamento": 107722.48,
+            "peso": 21690.35,
+            "positivacao": 327.7,
+            "mom_fat": 12.8,
+            "mom_peso": 172.54,
+            "mom_pos": -6.16
+        },
+        {
+            "fornecedor": "AQUACOCO",
+            "faturamento": 66857.63,
+            "peso": 8979.6,
+            "positivacao": 386.5,
+            "mom_fat": 20.98,
+            "mom_peso": 23.59,
+            "mom_pos": 0.53
+        },
+        {
+            "fornecedor": "Cemil",
+            "faturamento": 32024.42,
+            "peso": 3393.42,
+            "positivacao": 190.3,
+            "mom_fat": -2.58,
+            "mom_peso": 3.88,
+            "mom_pos": -12.94
+        },
+        {
+            "fornecedor": "McCain",
+            "faturamento": 28037.95,
+            "peso": 1367.32,
+            "positivacao": 94.7,
+            "mom_fat": 44.43,
+            "mom_peso": 38.42,
+            "mom_pos": 19.32
+        },
+        {
+            "fornecedor": "Mezzani",
+            "faturamento": 25901.52,
+            "peso": 753.48,
+            "positivacao": 178.3,
+            "mom_fat": 11.96,
+            "mom_peso": 12.34,
+            "mom_pos": -5.98
+        },
+        {
+            "fornecedor": "Sulminas",
+            "faturamento": 17747.53,
+            "peso": 1419.83,
+            "positivacao": 148.7,
+            "mom_fat": 41.5,
+            "mom_peso": 53.83,
+            "mom_pos": -0.65
+        },
+        {
+            "fornecedor": "Guarathon",
+            "faturamento": 14612.3,
+            "peso": 3505.82,
+            "positivacao": 163.2,
+            "mom_fat": -3.89,
+            "mom_peso": -8.06,
+            "mom_pos": -4.02
+        },
+        {
+            "fornecedor": "Flor do Vale",
+            "faturamento": 12277.47,
+            "peso": 845.11,
+            "positivacao": 64.8,
+            "mom_fat": -98.47,
+            "mom_peso": -97.93,
+            "mom_pos": -96.3
+        },
+        {
+            "fornecedor": "Amendupã",
+            "faturamento": 10316.43,
+            "peso": 509.48,
+            "positivacao": 87.3,
+            "mom_fat": -8.2,
+            "mom_peso": -9.45,
+            "mom_pos": -3.06
+        },
+        {
+            "fornecedor": "POLENGHI INDS.",
+            "faturamento": 10050.33,
+            "peso": 66.05,
+            "positivacao": 68.7,
+            "mom_fat": 0.78,
+            "mom_peso": 12.68,
+            "mom_pos": -20.73
+        },
+        {
+            "fornecedor": "FRICÓ",
+            "faturamento": 8986.73,
+            "peso": 491.33,
+            "positivacao": 36.8,
+            "mom_fat": -7.25,
+            "mom_peso": -10.89,
+            "mom_pos": -25.0
+        },
+        {
+            "fornecedor": "Ok Alimentos",
+            "faturamento": 8962.93,
+            "peso": 108.29,
+            "positivacao": 79.0,
+            "mom_fat": -17.85,
+            "mom_peso": 4.15,
+            "mom_pos": -10.67
+        },
+        {
+            "fornecedor": "Kejão",
+            "faturamento": 4959.82,
+            "peso": 90.17,
+            "positivacao": 66.8,
+            "mom_fat": -71.58,
+            "mom_peso": -71.55,
+            "mom_pos": -65.06
+        },
+        {
+            "fornecedor": "OURO VERDE",
+            "faturamento": 4854.39,
+            "peso": 41.8,
+            "positivacao": 46.5,
+            "mom_fat": -86.97,
+            "mom_peso": -89.39,
+            "mom_pos": -82.5
+        },
+        {
+            "fornecedor": "BEBIDAS MUTERLE",
+            "faturamento": 4784.63,
+            "peso": 1699.0,
+            "positivacao": 28.2,
+            "mom_fat": -55.84,
+            "mom_peso": -57.21,
+            "mom_pos": -55.38
+        },
+        {
+            "fornecedor": "Doces Vieira",
+            "faturamento": 4449.38,
+            "peso": 78.81,
+            "positivacao": 45.0,
+            "mom_fat": -25.38,
+            "mom_peso": -27.54,
+            "mom_pos": -24.0
+        },
+        {
+            "fornecedor": "Vale do Pardo",
+            "faturamento": 3635.25,
+            "peso": 227.13,
+            "positivacao": 76.5,
+            "mom_fat": 8.71,
+            "mom_peso": 9.51,
+            "mom_pos": -1.22
+        },
+        {
+            "fornecedor": "FRINORDESTE ALIMENTOS",
+            "faturamento": 2166.84,
+            "peso": 4.83,
+            "positivacao": 6.8,
+            "mom_fat": -1.89,
+            "mom_peso": -12.9,
+            "mom_pos": -21.74
+        },
+        {
+            "fornecedor": "NOVA MIX QUATA",
+            "faturamento": 1812.67,
+            "peso": 4756.03,
+            "positivacao": 8.8,
+            "mom_fat": 3.01,
+            "mom_peso": -81.05,
+            "mom_pos": -3.7
+        },
+        {
+            "fornecedor": "Jayna",
+            "faturamento": 1538.61,
+            "peso": 31.02,
+            "positivacao": 18.5,
+            "mom_fat": 4.29,
+            "mom_peso": 13.0,
+            "mom_pos": 0.0
+        },
+        {
+            "fornecedor": "GULOZITOS ALIM",
+            "faturamento": 1428.61,
+            "peso": 4.91,
+            "positivacao": 18.5,
+            "mom_fat": 93.32,
+            "mom_peso": 453.21,
+            "mom_pos": 8.82
+        },
+        {
+            "fornecedor": "VINICOLA CASA MUTERLE",
+            "faturamento": 1342.5,
+            "peso": 776.4,
+            "positivacao": 9.8,
+            "mom_fat": -93.09,
+            "mom_peso": -89.73,
+            "mom_pos": -85.29
+        },
+        {
+            "fornecedor": "COCO DO VALE",
+            "faturamento": 669.3,
+            "peso": 5.4,
+            "positivacao": 3.3,
+            "mom_fat": 0.0,
+            "mom_peso": 0.0,
+            "mom_pos": 0.0
+        },
+        {
+            "fornecedor": "SANTA HELENA",
+            "faturamento": 588.5,
+            "peso": 176.4,
+            "positivacao": 14.8,
+            "mom_fat": -100.0,
+            "mom_peso": -100.0,
+            "mom_pos": -100.0
+        },
+        {
+            "fornecedor": "FRIGOLD",
+            "faturamento": 85.62,
+            "peso": 5.83,
+            "positivacao": 0.7,
+            "mom_fat": 0.0,
+            "mom_peso": 0.0,
+            "mom_pos": 0.0
+        }
+    ],
+    "screen2_top_products": {
+        "faturamento": [
+            {
+                "codigo": 610103345,
+                "produto": "Pet Bob Esponja Elege 320G Morango",
+                "avg_fat": 73846.8,
+                "avg_peso": 2795.09,
+                "avg_pos": 506.0,
+                "mom_fat": 4.6,
+                "mom_peso": 4.64,
+                "mom_pos": 0.39
+            },
+            {
+                "codigo": 5000,
+                "produto": "Divinus Massa Rolo Pastel 1Kg",
+                "avg_fat": 73261.82,
+                "avg_peso": 7233.5,
+                "avg_pos": 257.2,
+                "mom_fat": 18.59,
+                "mom_peso": 18.61,
+                "mom_pos": -4.56
+            },
+            {
+                "codigo": 306348,
+                "produto": "Bb Pao Pvt Tradicional 480G",
+                "avg_fat": 63241.21,
+                "avg_peso": 3815.28,
+                "avg_pos": 358.0,
+                "mom_fat": 27.62,
+                "mom_peso": 23.01,
+                "mom_pos": 5.33
+            },
+            {
+                "codigo": 304191,
+                "produto": "Bb Pao De Hamburguer Tipo Brioche 520G Pvt",
+                "avg_fat": 59679.62,
+                "avg_peso": 2458.56,
+                "avg_pos": 247.7,
+                "mom_fat": 52.82,
+                "mom_peso": 52.82,
+                "mom_pos": 5.39
+            },
+            {
+                "codigo": 300155,
+                "produto": "Bb Pao Pvt Integral 480G",
+                "avg_fat": 56399.98,
+                "avg_peso": 3383.92,
+                "avg_pos": 352.3,
+                "mom_fat": 17.96,
+                "mom_peso": 11.01,
+                "mom_pos": 0.3
+            },
+            {
+                "codigo": 382035,
+                "produto": "Aquacoco Agua De Coco 300Ml Pct 12 Und",
+                "avg_fat": 34515.03,
+                "avg_peso": 5007.6,
+                "avg_pos": 360.8,
+                "mom_fat": 18.14,
+                "mom_peso": 18.12,
+                "mom_pos": 3.5
+            },
+            {
+                "codigo": 303422,
+                "produto": "Bb Pao De Hamburguer Com Gergelim 420G Pvt",
+                "avg_fat": 34185.1,
+                "avg_peso": 1140.3,
+                "avg_pos": 199.7,
+                "mom_fat": 30.28,
+                "mom_peso": 30.28,
+                "mom_pos": 1.09
+            },
+            {
+                "codigo": 311410,
+                "produto": "Bb Tradicao Pao Branco 400G Lv",
+                "avg_fat": 28746.03,
+                "avg_peso": 147.5,
+                "avg_pos": 145.7,
+                "mom_fat": -19.59,
+                "mom_peso": -19.6,
+                "mom_pos": -16.2
+            },
+            {
+                "codigo": 610125463,
+                "produto": "Polpa Bat Beb Lac Mor/Mor 510G",
+                "avg_fat": 27763.44,
+                "avg_peso": 2358.79,
+                "avg_pos": 250.7,
+                "mom_fat": 3.4,
+                "mom_peso": 3.42,
+                "mom_pos": 0.71
+            },
+            {
+                "codigo": 382066,
+                "produto": "Aquacoco Agua De Coco 1L Pct 6 Und",
+                "avg_fat": 27282.33,
+                "avg_peso": 2732.4,
+                "avg_pos": 159.2,
+                "mom_fat": 19.83,
+                "mom_peso": 19.83,
+                "mom_pos": 8.33
+            }
+        ],
+        "peso": [
+            {
+                "codigo": 302846,
+                "produto": "Catupiry Qj Maturado Mofo Azul Frac Apeti Kg",
+                "avg_fat": 2897.09,
+                "avg_peso": 19422.08,
+                "avg_pos": 8.5,
+                "mom_fat": 199.34,
+                "mom_peso": 225.69,
+                "mom_pos": 160.0
+            },
+            {
+                "codigo": 5000,
+                "produto": "Divinus Massa Rolo Pastel 1Kg",
+                "avg_fat": 73261.82,
+                "avg_peso": 7233.5,
+                "avg_pos": 257.2,
+                "mom_fat": 18.59,
+                "mom_peso": 18.61,
+                "mom_pos": -4.56
+            },
+            {
+                "codigo": 382035,
+                "produto": "Aquacoco Agua De Coco 300Ml Pct 12 Und",
+                "avg_fat": 34515.03,
+                "avg_peso": 5007.6,
+                "avg_pos": 360.8,
+                "mom_fat": 18.14,
+                "mom_peso": 18.12,
+                "mom_pos": 3.5
+            },
+            {
+                "codigo": 206031,
+                "produto": "Quata Qj. Tipo Gorgonzola Kg",
+                "avg_fat": 750.74,
+                "avg_peso": 4736.17,
+                "avg_pos": 4.0,
+                "mom_fat": -72.79,
+                "mom_peso": -81.41,
+                "mom_pos": -66.67
+            },
+            {
+                "codigo": 306348,
+                "produto": "Bb Pao Pvt Tradicional 480G",
+                "avg_fat": 63241.21,
+                "avg_peso": 3815.28,
+                "avg_pos": 358.0,
+                "mom_fat": 27.62,
+                "mom_peso": 23.01,
+                "mom_pos": 5.33
+            },
+            {
+                "codigo": 300155,
+                "produto": "Bb Pao Pvt Integral 480G",
+                "avg_fat": 56399.98,
+                "avg_peso": 3383.92,
+                "avg_pos": 352.3,
+                "mom_fat": 17.96,
+                "mom_peso": 11.01,
+                "mom_pos": 0.3
+            },
+            {
+                "codigo": 610501397,
+                "produto": "Qj Fracao Provolone Cur President Kg",
+                "avg_fat": 259.56,
+                "avg_peso": 2810.52,
+                "avg_pos": 2.3,
+                "mom_fat": 0.0,
+                "mom_peso": 0.0,
+                "mom_pos": 0.0
+            },
+            {
+                "codigo": 610103345,
+                "produto": "Pet Bob Esponja Elege 320G Morango",
+                "avg_fat": 73846.8,
+                "avg_peso": 2795.09,
+                "avg_pos": 506.0,
+                "mom_fat": 4.6,
+                "mom_peso": 4.64,
+                "mom_pos": 0.39
+            },
+            {
+                "codigo": 382066,
+                "produto": "Aquacoco Agua De Coco 1L Pct 6 Und",
+                "avg_fat": 27282.33,
+                "avg_peso": 2732.4,
+                "avg_pos": 159.2,
+                "mom_fat": 19.83,
+                "mom_peso": 19.83,
+                "mom_pos": 8.33
+            },
+            {
+                "codigo": 5025,
+                "produto": "Divinus Massa Rolo Pastel 2 Kg",
+                "avg_fat": 26551.29,
+                "avg_peso": 2692.33,
+                "avg_pos": 67.2,
+                "mom_fat": 2.11,
+                "mom_peso": 2.11,
+                "mom_pos": -15.07
+            }
+        ],
+        "positivacao": [
+            {
+                "codigo": 610103345,
+                "produto": "Pet Bob Esponja Elege 320G Morango",
+                "avg_fat": 73846.8,
+                "avg_peso": 2795.09,
+                "avg_pos": 506.0,
+                "mom_fat": 4.6,
+                "mom_peso": 4.64,
+                "mom_pos": 0.39
+            },
+            {
+                "codigo": 382035,
+                "produto": "Aquacoco Agua De Coco 300Ml Pct 12 Und",
+                "avg_fat": 34515.03,
+                "avg_peso": 5007.6,
+                "avg_pos": 360.8,
+                "mom_fat": 18.14,
+                "mom_peso": 18.12,
+                "mom_pos": 3.5
+            },
+            {
+                "codigo": 306348,
+                "produto": "Bb Pao Pvt Tradicional 480G",
+                "avg_fat": 63241.21,
+                "avg_peso": 3815.28,
+                "avg_pos": 358.0,
+                "mom_fat": 27.62,
+                "mom_peso": 23.01,
+                "mom_pos": 5.33
+            },
+            {
+                "codigo": 300155,
+                "produto": "Bb Pao Pvt Integral 480G",
+                "avg_fat": 56399.98,
+                "avg_peso": 3383.92,
+                "avg_pos": 352.3,
+                "mom_fat": 17.96,
+                "mom_peso": 11.01,
+                "mom_pos": 0.3
+            },
+            {
+                "codigo": 610502158,
+                "produto": "Req Crem Pocos De Caldas 200G Tradicional",
+                "avg_fat": 24914.1,
+                "avg_peso": 585.23,
+                "avg_pos": 315.2,
+                "mom_fat": 46.03,
+                "mom_peso": 46.01,
+                "mom_pos": 20.62
+            },
+            {
+                "codigo": 640117340,
+                "produto": "Batavo Iog Pense Zero 170G Mor Garrafinha",
+                "avg_fat": 8756.4,
+                "avg_peso": 404.8,
+                "avg_pos": 312.5,
+                "mom_fat": -58.09,
+                "mom_peso": -58.1,
+                "mom_pos": -37.92
+            },
+            {
+                "codigo": 610109371,
+                "produto": "Lt Ferm Bob 6X80G Morango",
+                "avg_fat": 15389.55,
+                "avg_peso": 940.64,
+                "avg_pos": 276.5,
+                "mom_fat": -6.27,
+                "mom_peso": -6.25,
+                "mom_pos": -2.15
+            },
+            {
+                "codigo": 610100477,
+                "produto": "Batavo Iog Nat 160G Integral",
+                "avg_fat": 16536.9,
+                "avg_peso": 761.32,
+                "avg_pos": 275.0,
+                "mom_fat": 16.92,
+                "mom_peso": 16.96,
+                "mom_pos": -5.86
+            },
+            {
+                "codigo": 610107371,
+                "produto": "Lt Ferm Bob 6X80G Uva",
+                "avg_fat": 15431.41,
+                "avg_peso": 939.2,
+                "avg_pos": 271.8,
+                "mom_fat": -4.87,
+                "mom_peso": -4.81,
+                "mom_pos": -2.84
+            },
+            {
+                "codigo": 610108371,
+                "produto": "Lt Ferm Bob 6X80G Tradicional",
+                "avg_fat": 14826.68,
+                "avg_peso": 906.32,
+                "avg_pos": 270.7,
+                "mom_fat": -3.81,
+                "mom_peso": -3.82,
+                "mom_pos": 1.78
+            }
+        ]
+    },
+    "screen2_worst_products": {
+        "faturamento": [
+            {
+                "codigo": 750598,
+                "produto": "Quata Qj. Parmesao Fracionado 160G",
+                "avg_fat": 139.27,
+                "avg_peso": 1.14,
+                "avg_pos": 1.3,
+                "mom_fat": -102.56,
+                "mom_peso": -102.56,
+                "mom_pos": -85.71
+            },
+            {
+                "codigo": 610130340,
+                "produto": "Batavo Iogurte Probio2 Tradicional 170G",
+                "avg_fat": 542.47,
+                "avg_peso": 219.38,
+                "avg_pos": 38.8,
+                "mom_fat": -101.98,
+                "mom_peso": -101.98,
+                "mom_pos": -96.67
+            },
+            {
+                "codigo": 310731,
+                "produto": "Ouro Verde Semente De Chia 30G C/16",
+                "avg_fat": 114.15,
+                "avg_peso": 1.0,
+                "avg_pos": 2.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310144,
+                "produto": "Ouro Verde Camomila 20G C/10",
+                "avg_fat": 77.61,
+                "avg_peso": 0.85,
+                "avg_pos": 2.3,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310342,
+                "produto": "Ouro Verde Corante 50G C/16",
+                "avg_fat": 101.08,
+                "avg_peso": 1.55,
+                "avg_pos": 4.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310878,
+                "produto": "Ouro Verde Semente De Pichuri 6G C/10",
+                "avg_fat": 62.38,
+                "avg_peso": 0.45,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 335187,
+                "produto": "Dv 24X23G Beijo De Moca  Display",
+                "avg_fat": 5.95,
+                "avg_peso": 0.09,
+                "avg_pos": 0.2,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310267,
+                "produto": "Ouro Verde Coco Ralado Desidratado 50G C/10",
+                "avg_fat": 82.49,
+                "avg_peso": 0.7,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310311,
+                "produto": "Ouro Verde Corante 100G C/16",
+                "avg_fat": 34.03,
+                "avg_peso": 0.35,
+                "avg_pos": 1.0,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310021,
+                "produto": "Ouro Verde Acafrao 100G C/16",
+                "avg_fat": 101.98,
+                "avg_peso": 0.9,
+                "avg_pos": 2.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            }
+        ],
+        "peso": [
+            {
+                "codigo": 750598,
+                "produto": "Quata Qj. Parmesao Fracionado 160G",
+                "avg_fat": 139.27,
+                "avg_peso": 1.14,
+                "avg_pos": 1.3,
+                "mom_fat": -102.56,
+                "mom_peso": -102.56,
+                "mom_pos": -85.71
+            },
+            {
+                "codigo": 610130340,
+                "produto": "Batavo Iogurte Probio2 Tradicional 170G",
+                "avg_fat": 542.47,
+                "avg_peso": 219.38,
+                "avg_pos": 38.8,
+                "mom_fat": -101.98,
+                "mom_peso": -101.98,
+                "mom_pos": -96.67
+            },
+            {
+                "codigo": 310731,
+                "produto": "Ouro Verde Semente De Chia 30G C/16",
+                "avg_fat": 114.15,
+                "avg_peso": 1.0,
+                "avg_pos": 2.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310144,
+                "produto": "Ouro Verde Camomila 20G C/10",
+                "avg_fat": 77.61,
+                "avg_peso": 0.85,
+                "avg_pos": 2.3,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310342,
+                "produto": "Ouro Verde Corante 50G C/16",
+                "avg_fat": 101.08,
+                "avg_peso": 1.55,
+                "avg_pos": 4.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310878,
+                "produto": "Ouro Verde Semente De Pichuri 6G C/10",
+                "avg_fat": 62.38,
+                "avg_peso": 0.45,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 335187,
+                "produto": "Dv 24X23G Beijo De Moca  Display",
+                "avg_fat": 5.95,
+                "avg_peso": 0.09,
+                "avg_pos": 0.2,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310267,
+                "produto": "Ouro Verde Coco Ralado Desidratado 50G C/10",
+                "avg_fat": 82.49,
+                "avg_peso": 0.7,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310311,
+                "produto": "Ouro Verde Corante 100G C/16",
+                "avg_fat": 34.03,
+                "avg_peso": 0.35,
+                "avg_pos": 1.0,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310021,
+                "produto": "Ouro Verde Acafrao 100G C/16",
+                "avg_fat": 101.98,
+                "avg_peso": 0.9,
+                "avg_pos": 2.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            }
+        ],
+        "positivacao": [
+            {
+                "codigo": 310731,
+                "produto": "Ouro Verde Semente De Chia 30G C/16",
+                "avg_fat": 114.15,
+                "avg_peso": 1.0,
+                "avg_pos": 2.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310144,
+                "produto": "Ouro Verde Camomila 20G C/10",
+                "avg_fat": 77.61,
+                "avg_peso": 0.85,
+                "avg_pos": 2.3,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310342,
+                "produto": "Ouro Verde Corante 50G C/16",
+                "avg_fat": 101.08,
+                "avg_peso": 1.55,
+                "avg_pos": 4.7,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310878,
+                "produto": "Ouro Verde Semente De Pichuri 6G C/10",
+                "avg_fat": 62.38,
+                "avg_peso": 0.45,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 335187,
+                "produto": "Dv 24X23G Beijo De Moca  Display",
+                "avg_fat": 5.95,
+                "avg_peso": 0.09,
+                "avg_pos": 0.2,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310267,
+                "produto": "Ouro Verde Coco Ralado Desidratado 50G C/10",
+                "avg_fat": 82.49,
+                "avg_peso": 0.7,
+                "avg_pos": 1.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310311,
+                "produto": "Ouro Verde Corante 100G C/16",
+                "avg_fat": 34.03,
+                "avg_peso": 0.35,
+                "avg_pos": 1.0,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310021,
+                "produto": "Ouro Verde Acafrao 100G C/16",
+                "avg_fat": 101.98,
+                "avg_peso": 0.9,
+                "avg_pos": 2.5,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 310830,
+                "produto": "Ouro Verde Uvas Passas 80G C/12",
+                "avg_fat": 55.07,
+                "avg_peso": 0.4,
+                "avg_pos": 1.2,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            },
+            {
+                "codigo": 610131340,
+                "produto": "Batavo Iogurte Probio2 Ameixa 170G",
+                "avg_fat": 368.74,
+                "avg_peso": 149.17,
+                "avg_pos": 25.2,
+                "mom_fat": -100.0,
+                "mom_peso": -100.0,
+                "mom_pos": -100.0
+            }
+        ]
+    }
+}
