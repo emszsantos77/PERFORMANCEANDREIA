@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard JBS</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          'brand-dark': '#0B1220',
+          'brand-card': '#111827',
+          'brand-border': '#1E293B',
+          'brand-accent': '#10B981',
+          'brand-warning': '#EF4444',
+          'brand-blue': '#3B82F6'
+        }
+      }
+    }
+  }
+</script>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0B1220;
+    color: #E2E8F0;
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+  }
+
+  #app-wrapper {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+  }
+
+  #main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  #top-header {
+    padding: 10px 20px;
+    border-bottom: 1px solid #1E293B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    background: #0D1526;
+  }
+
+  .screen {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .kpi-card {
+    background: #111827;
+    border: 1px solid #1E293B;
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+
+  .kpi-label {
+    color: #64748B;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .kpi-value {
+    font-size: 1.55rem;
+    font-weight: 900;
+    color: #F1F5F9;
+    margin-top: 4px;
+    line-height: 1.1;
+  }
+
+  .kpi-sub {
+    font-size: 0.72rem;
+    color: #475569;
+    margin-top: 3px;
+  }
+
+  .kpi-mom {
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-top: 6px;
+  }
+
+  .panel {
+    background: #111827;
+    border: 1px solid #1E293B;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .panel-title {
+    font-size: 1rem;
+    font-weight: 800;
+    color: #F1F5F9;
+  }
+
+  .panel-sub {
+    font-size: 0.75rem;
+    color: #64748B;
+    margin-top: 2px;
+  }
+
+  .equal-panel {
+    height: 420px;
+  }
+
+  #industries-list {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+
+  .ind-card {
+    background: #0B1220;
+    border: 1px solid #1E293B;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+  }
+
+  .ind-name {
+    font-size: 0.95rem;
+    font-weight: 800;
+    color: #E2E8F0;
+  }
+
+  .ind-sub {
+    font-size: 0.72rem;
+    color: #64748B;
+    margin-top: 2px;
+  }
+
+  .mom-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .mom-box {
+    background: #111827;
+    border-radius: 7px;
+    padding: 7px 6px;
+    text-align: center;
+  }
+
+  .mom-lbl {
+    font-size: 0.62rem;
+    font-weight: 700;
+    color: #475569;
+    text-transform: uppercase;
+  }
+
+  .mom-val {
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-top: 2px;
+  }
+
+  .city-card {
+    background: rgba(11, 18, 32, 0.72);
+    border: 1px solid #1E293B;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+
+  .city-title {
+    font-size: 1.1rem;
+    font-weight: 800;
+    color: #F1F5F9;
+  }
+
+  .city-sub {
+    font-size: 0.85rem;
+    color: #94A3B8;
+    margin-top: 4px;
+  }
+
+  .city-badge {
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 800;
+    padding: 6px 13px;
+    white-space: nowrap;
+  }
+
+  .city-detail {
+    font-size: 0.82rem;
+    color: #94A3B8;
+    margin-top: 10px;
+    padding-top: 8px;
+    border-top: 1px solid #1E293B;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+
+  .seller-photo-btn {
+    cursor: pointer;
+    transition: transform 0.2s, border-color 0.2s;
+  }
+
+  .seller-photo-btn:hover {
+    transform: scale(1.1);
+  }
+
+  .seller-photo-btn img {
+    border: 2px solid #1E293B;
+    border-radius: 9999px;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+  }
+
+  .seller-photo-btn:hover img {
+    border-color: #10B981;
+  }
+
+  #seller-modal {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    background: rgba(2, 6, 23, 0.85);
+    backdrop-filter: blur(5px);
+    z-index: 1000;
+  }
+
+  #seller-modal.open {
+    display: flex;
+  }
+
+  .modal-box {
+    width: min(860px, 100%);
+    max-height: 88vh;
+    overflow-y: auto;
+    background: #151D30;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 22px;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.5);
+  }
+
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1E293B;
+    border-radius: 4px;
+  }
+
+  .s2-table th {
+    position: sticky;
+    top: 0;
+    background: #111827;
+    z-index: 1;
+  }
+
+  .prod-card {
+    background: #0B1220;
+    border: 1px solid #1E293B;
+    border-radius: 10px;
+    padding: 14px;
+    margin-bottom: 8px;
+  }
+
+  .prod-name {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #E2E8F0;
+  }
+
+  .prod-cod {
+    font-size: 0.72rem;
+    color: #475569;
+    margin-top: 2px;
+  }
+
+  .prod-val {
+    font-size: 1rem;
+    font-weight: 800;
+  }
+
+  .prod-mom {
+    font-size: 0.82rem;
+    font-weight: 700;
+    margin-top: 3px;
+  }
+
+  .btn-nav {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #1E293B;
+    color: #94A3B8;
+  }
+
+  .active-nav {
+    background: #10B981 !important;
+    color: #FFFFFF !important;
+  }
+
+  .tab-btn {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    background: #1E293B;
+    color: #64748B;
+  }
+
+  .tab-btn:hover {
+    color: #FFFFFF;
+  }
+
+  .tab-btn-active-green {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    background: #10B981;
+    color: #FFFFFF;
+  }
+
+  .tab-btn-active-red {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    background: #EF4444;
+    color: #FFFFFF;
+  }
+
+  .text-green {
+    color: #10B981;
+  }
+
+  .text-red {
+    color: #EF4444;
+  }
+
+  @media (max-width: 1100px) {
+    #top-header {
+      align-items: flex-start;
+      gap: 12px;
+      flex-direction: column;
+    }
+
+    .kpi-grid {
+      grid-template-columns: repeat(2, 1fr) !important;
+    }
+
+    .charts-grid,
+    .main-grid,
+    .cities-grid,
+    .products-grid {
+      grid-template-columns: 1fr !important;
+    }
+
+    .equal-panel {
+      height: auto;
+      min-height: 420px;
+    }
+  }
+</style>
+</head>
+
+<body>
+<div id="app-wrapper">
+  <div id="main-content">
+
+    <div id="top-header">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <span style="background:#10B981;color:#FFFFFF;font-size:.65rem;font-weight:800;padding:3px 8px;border-radius:999px;">
+            INDICADORES COMERCIAIS JBS
+          </span>
+
+          <span style="color:#475569;font-size:.72rem;" id="header-periodo">
+            • Carregando...
+          </span>
+        </div>
+
+        <div style="font-size:1.4rem;font-weight:900;color:#F1F5F9;line-height:1.1;margin-top:2px;">
+          Decisões que Geram Valor
+        </div>
+
+        <div style="font-size:.72rem;color:#475569;">
+          Análise executiva baseada em
+          <strong style="color:#10B981;">médias mensais.</strong>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+        <button id="btn-screen1" onclick="switchScreen(1)" class="btn-nav active-nav">
+          <i class="fa-solid fa-chart-line mr-1"></i>
+          Indicadores Gerais
+        </button>
+
+        <button id="btn-screen2" onclick="switchScreen(2)" class="btn-nav">
+          <i class="fa-solid fa-boxes-stacked mr-1"></i>
+          Monitor de Produtos
+        </button>
+
+        <div style="background:#111827;border:1px solid #1E293B;border-radius:10px;padding:8px 14px;text-align:right;">
+          <div style="font-size:.62rem;color:#64748B;font-weight:700;text-transform:uppercase;">
+            Faturamento Médio
+          </div>
+          <div style="font-size:1rem;font-weight:900;color:#F1F5F9;" id="header-fat-medio">—</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="screen-1" class="screen">
+
+      <div class="kpi-grid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:10px;">
+        <div class="kpi-card">
+          <div class="kpi-label">Faturamento Líquido</div>
+          <div class="kpi-value" id="kpi-fat-val">—</div>
+          <div class="kpi-sub">Média mensal (Venda – Dev.)</div>
+          <div class="kpi-mom" id="kpi-fat-mom"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Peso Líquido</div>
+          <div class="kpi-value" id="kpi-peso-val">—</div>
+          <div class="kpi-sub">Média mensal física</div>
+          <div class="kpi-mom" id="kpi-peso-mom"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Positivação (≥400)</div>
+          <div class="kpi-value" id="kpi-pos-val">—</div>
+          <div class="kpi-sub">Média de clientes ativos</div>
+          <div class="kpi-mom" id="kpi-pos-mom"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">% de Troca</div>
+          <div class="kpi-value" id="kpi-troca-val">—</div>
+          <div class="kpi-sub">Trocas s/ Fat. Líquido</div>
+          <div class="kpi-mom" id="kpi-troca-mom"></div>
+        </div>
+
+        <div class="kpi-card">
+          <div class="kpi-label">Ticket Médio</div>
+          <div class="kpi-value" id="kpi-tm-val">—</div>
+          <div class="kpi-sub">Média de ticket por NF</div>
+          <div class="kpi-mom" id="kpi-tm-mom"></div>
+        </div>
+      </div>
+
+      <div class="charts-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="panel" style="height:240px;">
+          <div class="panel-title">Histórico de Faturamento Líquido (MoM)</div>
+          <div class="panel-sub">Evolução de faturamento: vendas menos devoluções.</div>
+          <div style="flex:1;margin-top:10px;position:relative;">
+            <canvas id="chartFaturamento"></canvas>
+          </div>
+        </div>
+
+        <div class="panel" style="height:240px;">
+          <div class="panel-title">Histórico de Volume / Peso Líquido (MoM)</div>
+          <div class="panel-sub">Evolução do peso comercial físico comercializado.</div>
+          <div style="flex:1;margin-top:10px;position:relative;">
+            <canvas id="chartPeso"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <div class="main-grid" style="display:grid;grid-template-columns:7fr 5fr;gap:14px;">
+        <div class="panel equal-panel">
+          <div class="panel-title">🏆 Ranking Comercial de Vendedores</div>
+          <div class="panel-sub">Performance do último mês e crescimento MoM.</div>
+
+          <div style="flex:1;overflow-y:auto;margin-top:10px;">
+            <table style="width:100%;border-collapse:collapse;">
+              <thead>
+                <tr style="border-bottom:1px solid #1E293B;color:#64748B;font-size:.7rem;text-transform:uppercase;font-weight:700;">
+                  <th style="padding:8px 6px;text-align:center;">Pos.</th>
+                  <th style="padding:8px 6px;text-align:left;">Consultor</th>
+                  <th style="padding:8px 6px;text-align:right;">Fat. Líquido</th>
+                  <th style="padding:8px 6px;text-align:right;">Crescimento</th>
+                </tr>
+              </thead>
+              <tbody id="sellers-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel equal-panel">
+          <div class="panel-title">📊 Evolução por Indústria</div>
+          <div class="panel-sub">Crescimento MoM combinando faturamento, peso e positivação.</div>
+          <div id="industries-list" style="margin-top:10px;"></div>
+        </div>
+      </div>
+
+      <div class="cities-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="panel">
+          <div class="panel-title" style="color:#10B981;">
+            ⬆ Cidades em Destaque (Índice de Crescimento)
+          </div>
+          <div class="panel-sub">Média de crescimento MoM: faturamento, peso e positivação.</div>
+          <div id="top-cities" style="margin-top:12px;"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title" style="color:#EF4444;">
+            ⬇ Cidades em Retração (Índice de Retração)
+          </div>
+          <div class="panel-sub">Média de contração MoM: faturamento, peso e positivação.</div>
+          <div id="worst-cities" style="margin-top:12px;"></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="screen-2" class="screen hidden">
+      <div class="panel">
+        <div class="panel-title">📊 Performance por Indústria (Médias Mensais)</div>
+        <div class="panel-sub">
+          Faturamento, Peso e Positivação representam médias mensais. MoM é a variação do último mês.
+        </div>
+
+        <div style="overflow-x:auto;margin-top:12px;">
+          <table class="s2-table" style="width:100%;border-collapse:collapse;font-size:.85rem;">
+            <thead>
+              <tr style="border-bottom:1px solid #1E293B;color:#64748B;font-size:.7rem;text-transform:uppercase;font-weight:700;">
+                <th style="padding:10px 12px;text-align:left;">Indústria</th>
+                <th style="padding:10px 12px;text-align:right;">Fat. Médio Mensal</th>
+                <th style="padding:10px 12px;text-align:right;">Peso Médio Mensal</th>
+                <th style="padding:10px 12px;text-align:right;">Positivação Média</th>
+                <th style="padding:10px 12px;text-align:right;">MoM Fat.</th>
+                <th style="padding:10px 12px;text-align:right;">MoM Peso</th>
+                <th style="padding:10px 12px;text-align:right;">MoM Posit.</th>
+              </tr>
+            </thead>
+            <tbody id="s2-ind-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="products-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="panel">
+          <div class="panel-title" style="color:#10B981;">📈 Top Produtos – Maior Desempenho</div>
+
+          <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;">
+            <button id="tab-top-faturamento" onclick="switchTab('top','faturamento')" class="tab-btn-active-green">
+              Faturamento
+            </button>
+            <button id="tab-top-peso" onclick="switchTab('top','peso')" class="tab-btn">
+              Volume (Kg)
+            </button>
+            <button id="tab-top-positivacao" onclick="switchTab('top','positivacao')" class="tab-btn">
+              Positivação
+            </button>
+          </div>
+
+          <div id="s2-top-list" style="margin-top:10px;flex:1;overflow-y:auto;max-height:420px;"></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-title" style="color:#EF4444;">📉 Top Produtos – Maior Queda (MoM)</div>
+
+          <div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;">
+            <button id="tab-worst-faturamento" onclick="switchTab('worst','faturamento')" class="tab-btn-active-red">
+              Faturamento
+            </button>
+            <button id="tab-worst-peso" onclick="switchTab('worst','peso')" class="tab-btn">
+              Volume (Kg)
+            </button>
+            <button id="tab-worst-positivacao" onclick="switchTab('worst','positivacao')" class="tab-btn">
+              Positivação
+            </button>
+          </div>
+
+          <div id="s2-worst-list" style="margin-top:10px;flex:1;overflow-y:auto;max-height:420px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="seller-modal" onclick="handleModalClick(event)">
+  <div class="modal-box">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px solid #1E293B;padding-bottom:14px;margin-bottom:16px;">
+      <div>
+        <div id="modal-seller-name" style="font-size:1.3rem;font-weight:900;color:#F1F5F9;"></div>
+        <div id="modal-seller-sub" style="font-size:.78rem;color:#64748B;margin-top:3px;"></div>
+      </div>
+
+      <button onclick="closeModal()" style="background:none;border:none;color:#64748B;font-size:1.2rem;cursor:pointer;">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <div id="modal-kpis" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px;"></div>
+
+    <div style="overflow-x:auto;">
+      <table style="width:100%;border-collapse:collapse;font-size:.85rem;">
+        <thead>
+          <tr style="border-bottom:1px solid #1E293B;color:#64748B;font-size:.7rem;text-transform:uppercase;font-weight:700;">
+            <th style="padding:8px 10px;text-align:left;">Mês</th>
+            <th style="padding:8px 10px;text-align:right;">Fat. Líquido</th>
+            <th style="padding:8px 10px;text-align:right;">Peso Líquido</th>
+            <th style="padding:8px 10px;text-align:right;">Positivação</th>
+            <th style="padding:8px 10px;text-align:right;">MoM Fat.</th>
+          </tr>
+        </thead>
+        <tbody id="modal-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+  let dashData = {};
+  let chartFat = null;
+  let chartPeso = null;
+
+  const fmt = (v, d = 2) =>
+    Number(v || 0).toLocaleString('pt-BR', {
+      minimumFractionDigits: d,
+      maximumFractionDigits: d
+    });
+
+  const brl = v =>
+    Number(v || 0).toLocaleString('pt-BR', {
+      style: 'currency',
+      currency: 'BRL'
+    });
+
+  const pct = v => {
+    const n = Number(v || 0);
+    return `${n >= 0 ? '+' : ''}${fmt(n, 1)}%`;
+  };
+
+  const cls = v => Number(v) >= 0 ? 'text-green' : 'text-red';
+
+  const ico = v =>
+    Number(v) >= 0
+      ? 'fa-arrow-trend-up'
+      : 'fa-arrow-trend-down';
+
+  async function initDashboard() {
+    try {
+      const response = await fetch('dashboard_data.json');
+
+      if (!response.ok) {
+        throw new Error('Arquivo dashboard_data.json não encontrado.');
+      }
+
+      dashData = await response.json();
+      renderAll();
+    } catch (error) {
+      alert('Erro ao carregar dashboard_data.json. Execute generate_data.py e abra o dashboard por um servidor local.');
+      console.error(error);
+    }
+  }
+
+  function renderAll() {
+    renderKPIs();
+    renderCharts();
+    renderSellers();
+    renderIndustries();
+    renderCities();
+
+    if (!document.getElementById('screen-2').classList.contains('hidden')) {
+      renderScreen2();
+    }
+  }
+
+  function renderKPIs() {
+    const averages = dashData.averages || {};
+    const monthly = dashData.monthly_metrics || [];
+
+    document.getElementById('header-fat-medio').innerHTML =
+      `${brl(averages.faturamento_liq)}
+      <span style="font-size:.75rem;" class="${cls(averages.growth_fat)}">
+        ${pct(averages.growth_fat)} MoM
+      </span>`;
+
+    document.getElementById('kpi-fat-val').textContent = brl(averages.faturamento_liq);
+    document.getElementById('kpi-fat-mom').innerHTML =
+      `<i class="fa-solid ${ico(averages.growth_fat)} mr-1"></i>
+      ${pct(averages.growth_fat)} MoM`;
+    document.getElementById('kpi-fat-mom').className =
+      `kpi-mom ${cls(averages.growth_fat)}`;
+
+    document.getElementById('kpi-peso-val').innerHTML =
+      `${fmt(averages.peso_liq, 1)}
+      <span style="font-size:.75rem;color:#94A3B8;">Kg</span>`;
+    document.getElementById('kpi-peso-mom').innerHTML =
+      `<i class="fa-solid ${ico(averages.growth_peso)} mr-1"></i>
+      ${pct(averages.growth_peso)} MoM`;
+    document.getElementById('kpi-peso-mom').className =
+      `kpi-mom ${cls(averages.growth_peso)}`;
+
+    document.getElementById('kpi-pos-val').innerHTML =
+      `${fmt(averages.positivacao, 0)}
+      <span style="font-size:.75rem;color:#94A3B8;">Cli</span>`;
+    document.getElementById('kpi-pos-mom').innerHTML =
+      `<i class="fa-solid ${ico(averages.growth_pos)} mr-1"></i>
+      ${pct(averages.growth_pos)} MoM`;
+    document.getElementById('kpi-pos-mom').className =
+      `kpi-mom ${cls(averages.growth_pos)}`;
+
+    document.getElementById('kpi-troca-val').textContent =
+      `${fmt(averages.pct_troca, 2)}%`;
+    document.getElementById('kpi-troca-mom').innerHTML =
+      `<i class="fa-solid ${ico(averages.growth_troca)} mr-1"></i>
+      ${pct(averages.growth_troca)} MoM`;
+    document.getElementById('kpi-troca-mom').className =
+      `kpi-mom ${cls(averages.growth_troca)}`;
+
+    document.getElementById('kpi-tm-val').textContent =
+      brl(averages.ticket_medio);
+    document.getElementById('kpi-tm-mom').innerHTML =
+      `<i class="fa-solid ${ico(averages.growth_tm)} mr-1"></i>
+      ${pct(averages.growth_tm)} MoM`;
+    document.getElementById('kpi-tm-mom').className =
+      `kpi-mom ${cls(averages.growth_tm)}`;
+
+    if (monthly.length) {
+      document.getElementById('header-periodo').textContent =
+        `• Histórico ${monthly[0].mes} – ${monthly[monthly.length - 1].mes}`;
+    }
+  }
+
+  function renderCharts() {
+    const monthly = dashData.monthly_metrics || [];
+    const labels = monthly.map(item => item.mes);
+    const faturamentos = monthly.map(item => item.faturamento_liq);
+    const pesos = monthly.map(item => item.peso_liq);
+
+    if (chartFat) {
+      chartFat.destroy();
+    }
+
+    if (chartPeso) {
+      chartPeso.destroy();
+    }
+
+    chartFat = new Chart(
+      document.getElementById('chartFaturamento').getContext('2d'),
+      {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [{
+            data: faturamentos,
+            borderColor: '#10B981',
+            backgroundColor: 'rgba(16,185,129,.10)',
+            borderWidth: 3,
+            fill: true,
+            tension: 0.35,
+            pointBackgroundColor: '#10B981',
+            pointRadius: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            }
+          },
+          scales: {
+            y: {
+              grid: {
+                color: '#1E293B'
+              },
+              ticks: {
+                color: '#94A3B8',
+                callback: value => `R$ ${(value / 1000000).toFixed(2)}M`
+              }
+            },
+            x: {
+              grid: {
+                display: false
+              },
+              ticks: {
+                color: '#94A3B8'
+              }
+            }
+          }
+        }
+      }
+    );
+
+    chartPeso = new Chart(
+      document.getElementById('chartPeso').getContext('2d'),
+      {
+        type: 'bar',
+        data: {
+          labels,
+          datasets: [{
+            data: pesos,
+            backgroundColor: 'rgba(59,130,246,.55)',
+            borderColor: '#3B82F6',
+            borderWidth: 1,
+            borderRadius: 5
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: {
+              display: false
+            }
+          },
+          scales: {
+            y: {
+              grid: {
+                color: '#1E293B'
+              },
+              ticks: {
+                color: '#94A3B8',
+                callback: value => `${(value / 1000).toFixed(0)} Ton`
+              }
+            },
+            x: {
+              grid: {
+                display: false
+              },
+              ticks: {
+                color: '#94A3B8'
+              }
+            }
+          }
+        }
+      }
+    );
+  }
+
+  function renderSellers() {
+    const sellers = dashData.sellers_ranking || [];
+    const tbody = document.getElementById('sellers-tbody');
+
+    tbody.innerHTML = '';
+
+    if (!sellers.length) {
+      tbody.innerHTML =
+        `<tr>
+          <td colspan="4" style="text-align:center;padding:24px;color:#475569;">
+            Nenhum vendedor encontrado.
+          </td>
+        </tr>`;
+      return;
+    }
+
+    sellers.forEach((seller, index) => {
+      let position = `${index + 1}`;
+
+      if (index === 0) position = '🥇 1º';
+      if (index === 1) position = '🥈 2º';
+      if (index === 2) position = '🥉 3º';
+
+      tbody.insertAdjacentHTML('beforeend', `
+        <tr style="border-bottom:1px solid #1E293B22;">
+          <td style="padding:10px 6px;text-align:center;color:#64748B;font-weight:800;font-size:.85rem;">
+            ${position}
+          </td>
+
+          <td style="padding:10px 6px;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <button class="seller-photo-btn" onclick="openModal(${seller.vendedor_id})" title="Ver histórico">
+                <img
+                  src="Imagens_vendedores/${seller.vendedor_id}.png"
+                  onerror="this.onerror=null;this.src='https://ui-avatars.com/api/?name=${encodeURIComponent(seller.nome)}&background=10B981&color=fff';"
+                >
+              </button>
+
+              <div>
+                <div style="font-weight:800;color:#F1F5F9;font-size:.9rem;">
+                  ${seller.nome}
+                </div>
+                <div style="font-size:.7rem;color:#475569;">
+                  Cód: ${seller.vendedor_id} · clique na foto p/ detalhes
+                </div>
+              </div>
+            </div>
+          </td>
+
+          <td style="padding:10px 6px;text-align:right;font-weight:900;color:#F1F5F9;">
+            ${brl(seller.jun_net)}
+          </td>
+
+          <td style="padding:10px 6px;text-align:right;font-weight:800;" class="${cls(seller.growth_mom)}">
+            <i class="fa-solid ${ico(seller.growth_mom)} mr-1"></i>
+            ${pct(seller.growth_mom)}
+          </td>
+        </tr>
+      `);
+    });
+  }
+
+  function renderIndustries() {
+    const industries = dashData.industries_growth || [];
+    const container = document.getElementById('industries-list');
+
+    container.innerHTML = '';
+
+    if (!industries.length) {
+      container.innerHTML =
+        `<div style="text-align:center;padding:24px;color:#475569;">
+          Nenhuma indústria encontrada.
+        </div>`;
+      return;
+    }
+
+    industries.forEach(industry => {
+      const momFat = industry.mom_fat ?? industry.avg_fat_g ?? 0;
+      const momPeso = industry.mom_peso ?? industry.avg_peso_g ?? 0;
+      const momPos = industry.mom_pos ?? industry.avg_pos_g ?? 0;
+      const combined = industry.combined_growth ?? 0;
+      const avgPos = industry.avg_positivacao ?? 0;
+
+      container.insertAdjacentHTML('beforeend', `
+        <div class="ind-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+            <div>
+              <div class="ind-name">${industry.fornecedor}</div>
+              <div class="ind-sub">
+                Pos. Média:
+                <strong style="color:#E2E8F0;">
+                  ${fmt(avgPos, 1)} Cli
+                </strong>
+              </div>
+            </div>
+
+            <div style="text-align:right;">
+              <div style="font-size:.85rem;font-weight:800;" class="${cls(combined)}">
+                ${pct(combined)} Índ.
+              </div>
+              <div style="font-size:.7rem;color:#475569;margin-top:2px;">
+                Fat. Último mês: ${brl(industry.jun_net)}
+              </div>
+            </div>
+          </div>
+
+          <div class="mom-grid">
+            <div class="mom-box">
+              <div class="mom-lbl">Fat. MoM</div>
+              <div class="mom-val ${cls(momFat)}">${pct(momFat)}</div>
+            </div>
+
+            <div class="mom-box">
+              <div class="mom-lbl">Peso MoM</div>
+              <div class="mom-val ${cls(momPeso)}">${pct(momPeso)}</div>
+            </div>
+
+            <div class="mom-box">
+              <div class="mom-lbl">Posit. MoM</div>
+              <div class="mom-val ${cls(momPos)}">${pct(momPos)}</div>
+            </div>
+          </div>
+        </div>
+      `);
+    });
+  }
+
+  function renderCities() {
+    renderCityList('top-cities', dashData.top_cities_growth || [], true);
+    renderCityList('worst-cities', dashData.worst_cities_growth || [], false);
+  }
+
+  function renderCityList(elementId, cities, positive) {
+    const element = document.getElementById(elementId);
+    element.innerHTML = '';
+
+    if (!cities.length) {
+      element.innerHTML =
+        `<div style="text-align:center;padding:24px;color:#475569;">
+          Nenhuma cidade encontrada.
+        </div>`;
+      return;
+    }
+
+    cities.forEach(city => {
+      const badgeStyle = positive
+        ? 'background:#10B98122;color:#10B981;'
+        : 'background:#EF444422;color:#EF4444;';
+
+      element.insertAdjacentHTML('beforeend', `
+        <div class="city-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+            <div>
+              <div class="city-title">${city.cidade}</div>
+              <div class="city-sub">Fat. Último mês: ${brl(city.jun_net)}</div>
+            </div>
+
+            <span class="city-badge" style="${badgeStyle}">
+              ${pct(city.combined_growth)} Índ.
+            </span>
+          </div>
+
+          <div class="city-detail">
+            <div>
+              Faturamento:
+              <strong class="${cls(city.avg_fat_g)}">${pct(city.avg_fat_g)}</strong>
+            </div>
+
+            <div>
+              Peso:
+              <strong class="${cls(city.avg_peso_g)}">${pct(city.avg_peso_g)}</strong>
+            </div>
+
+            <div>
+              Positivação:
+              <strong class="${cls(city.avg_pos_g)}">${pct(city.avg_pos_g)}</strong>
+            </div>
+          </div>
+        </div>
+      `);
+    });
+  }
+
+  function renderScreen2() {
+    const industries = dashData.screen2_industries || [];
+    const tbody = document.getElementById('s2-ind-tbody');
+
+    tbody.innerHTML = '';
+
+    industries.forEach(industry => {
+      const momFat = industry.mom_fat ?? 0;
+      const momPeso = industry.mom_peso ?? 0;
+      const momPos = industry.mom_pos ?? 0;
+
+      tbody.insertAdjacentHTML('beforeend', `
+        <tr style="border-bottom:1px solid #1E293B22;">
+          <td style="padding:10px 12px;font-weight:800;color:#F1F5F9;">
+            ${industry.fornecedor}
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;font-weight:900;color:#10B981;">
+            ${brl(industry.faturamento)}
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;color:#E2E8F0;">
+            ${fmt(industry.peso, 1)} Kg
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;color:#E2E8F0;">
+            ${fmt(industry.positivacao, 1)} Cli/mês
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;font-weight:800;" class="${cls(momFat)}">
+            ${pct(momFat)}
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;font-weight:800;" class="${cls(momPeso)}">
+            ${pct(momPeso)}
+          </td>
+
+          <td style="padding:10px 12px;text-align:right;font-weight:800;" class="${cls(momPos)}">
+            ${pct(momPos)}
+          </td>
+        </tr>
+      `);
+    });
+
+    switchTab('top', 'faturamento');
+    switchTab('worst', 'faturamento');
+  }
+
+  function switchTab(type, metric) {
+    const isTop = type === 'top';
+    const dataKey = isTop
+      ? 'screen2_top_products'
+      : 'screen2_worst_products';
+
+    const products = (dashData[dataKey] || {})[metric] || [];
+
+    ['faturamento', 'peso', 'positivacao'].forEach(item => {
+      const button = document.getElementById(`tab-${type}-${item}`);
+
+      button.className = item === metric
+        ? (isTop ? 'tab-btn-active-green' : 'tab-btn-active-red')
+        : 'tab-btn';
+    });
+
+    const container = document.getElementById(`s2-${type}-list`);
+    container.innerHTML = '';
+
+    const valueKeyMap = {
+      faturamento: 'avg_fat',
+      peso: 'avg_peso',
+      positivacao: 'avg_pos'
+    };
+
+    const valueKey = valueKeyMap[metric];
+
+    products.forEach((product, index) => {
+      const value = product[valueKey] ?? product.valor ?? 0;
+
+      const mom = metric === 'faturamento'
+        ? (product.mom_fat ?? 0)
+        : metric === 'peso'
+          ? (product.mom_peso ?? 0)
+          : (product.mom_pos ?? 0);
+
+      const formattedValue = metric === 'faturamento'
+        ? brl(value)
+        : metric === 'peso'
+          ? `${fmt(value, 1)} Kg`
+          : `${fmt(value, 1)} Cli/mês`;
+
+      const accentClass = isTop ? 'text-green' : 'text-red';
+
+      container.insertAdjacentHTML('beforeend', `
+        <div class="prod-card">
+          <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;">
+            <div style="display:flex;gap:10px;align-items:flex-start;">
+              <span style="color:#475569;font-weight:900;font-size:.9rem;min-width:20px;">
+                ${index + 1}
+              </span>
+
+              <div>
+                <div class="prod-name">${product.produto}</div>
+                <div class="prod-cod">Cód: ${product.codigo}</div>
+              </div>
+            </div>
+
+            <div style="text-align:right;">
+              <div class="prod-val ${accentClass}">${formattedValue}</div>
+              <div class="prod-mom ${cls(mom)}">MoM: ${pct(mom)}</div>
+            </div>
+          </div>
+        </div>
+      `);
+    });
+  }
+
+  function openModal(vendedorId) {
+    const seller = (dashData.sellers_ranking || []).find(
+      item => String(item.vendedor_id) === String(vendedorId)
+    );
+
+    if (!seller) {
+      return;
+    }
+
+    document.getElementById('modal-seller-name').textContent = seller.nome;
+    document.getElementById('modal-seller-sub').textContent =
+      `Código ${seller.vendedor_id} · Histórico mensal completo`;
+
+    const history = seller.historico || [];
+
+    const avgFat = history.reduce((total, item) => total + item.fat_liq, 0) / (history.length || 1);
+    const avgPeso = history.reduce((total, item) => total + item.peso_liq, 0) / (history.length || 1);
+    const avgPos = history.reduce((total, item) => total + item.positivacao, 0) / (history.length || 1);
+
+    document.getElementById('modal-kpis').innerHTML = `
+      <div style="background:#0B1220;border:1px solid #1E293B;border-radius:10px;padding:14px;">
+        <div style="font-size:.65rem;color:#64748B;font-weight:700;text-transform:uppercase;">
+          Fat. Médio Mensal
+        </div>
+        <div style="font-size:1.2rem;font-weight:900;color:#10B981;margin-top:6px;">
+          ${brl(avgFat)}
+        </div>
+      </div>
+
+      <div style="background:#0B1220;border:1px solid #1E293B;border-radius:10px;padding:14px;">
+        <div style="font-size:.65rem;color:#64748B;font-weight:700;text-transform:uppercase;">
+          Peso Médio Mensal
+        </div>
+        <div style="font-size:1.2rem;font-weight:900;color:#E2E8F0;margin-top:6px;">
+          ${fmt(avgPeso, 1)} Kg
+        </div>
+      </div>
+
+      <div style="background:#0B1220;border:1px solid #1E293B;border-radius:10px;padding:14px;">
+        <div style="font-size:.65rem;color:#64748B;font-weight:700;text-transform:uppercase;">
+          Positivação Média
+        </div>
+        <div style="font-size:1.2rem;font-weight:900;color:#E2E8F0;margin-top:6px;">
+          ${fmt(avgPos, 1)} Cli
+        </div>
+      </div>
+    `;
+
+    const tbody = document.getElementById('modal-tbody');
+    tbody.innerHTML = '';
+
+    history.forEach((item, index) => {
+      const previous = history[index - 1];
+
+      const momFat = previous && previous.fat_liq !== 0
+        ? ((item.fat_liq - previous.fat_liq) / Math.abs(previous.fat_liq) * 100)
+        : null;
+
+      tbody.insertAdjacentHTML('beforeend', `
+        <tr style="border-bottom:1px solid #1E293B22;">
+          <td style="padding:8px 10px;font-weight:700;color:#E2E8F0;">
+            ${item.mes}
+          </td>
+
+          <td style="padding:8px 10px;text-align:right;font-weight:800;color:#10B981;">
+            ${brl(item.fat_liq)}
+          </td>
+
+          <td style="padding:8px 10px;text-align:right;color:#E2E8F0;">
+            ${fmt(item.peso_liq, 1)} Kg
+          </td>
+
+          <td style="padding:8px 10px;text-align:right;color:#E2E8F0;">
+            ${item.positivacao} Cli
+          </td>
+
+          <td style="padding:8px 10px;text-align:right;font-weight:800;" class="${momFat !== null ? cls(momFat) : ''}">
+            ${momFat !== null
+              ? `<i class="fa-solid ${ico(momFat)} mr-1"></i>${pct(momFat)}`
+              : '—'}
+          </td>
+        </tr>
+      `);
+    });
+
+    document.getElementById('seller-modal').classList.add('open');
+  }
+
+  function closeModal() {
+    document.getElementById('seller-modal').classList.remove('open');
+  }
+
+  function handleModalClick(event) {
+    if (event.target === document.getElementById('seller-modal')) {
+      closeModal();
+    }
+  }
+
+  function switchScreen(screen) {
+    document.getElementById('screen-1').classList.toggle('hidden', screen !== 1);
+    document.getElementById('screen-2').classList.toggle('hidden', screen !== 2);
+
+    document.getElementById('btn-screen1').classList.toggle('active-nav', screen === 1);
+    document.getElementById('btn-screen2').classList.toggle('active-nav', screen === 2);
+
+    if (screen === 2) {
+      renderScreen2();
+    }
+  }
+
+  window.onload = initDashboard;
+</script>
+</body>
+</html>
